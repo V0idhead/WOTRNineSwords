@@ -8,7 +8,6 @@ using VoidHeadWOTRNineSwords.RivenHourglass;
 using VoidHeadWOTRNineSwords.ShadowHand;
 using VoidHeadWOTRNineSwords.StoneDragon;
 using VoidHeadWOTRNineSwords.TigerClaw;
-using VoidHeadWOTRNineSwords.WhiteRaven;
 
 namespace VoidHeadWOTRNineSwords.Swordsage
 {
@@ -41,7 +40,6 @@ namespace VoidHeadWOTRNineSwords.Swordsage
           MindStrike.Guid,
           OverwhelmingMountainStrike.Guid,
           RubyNightmareBlade.Guid,
-          WhiteRavenStrike.Guid,
           //DancingMongoose.Guid,
           DisruptingBlow.Guid,
           ElderMountainHammer.Guid,

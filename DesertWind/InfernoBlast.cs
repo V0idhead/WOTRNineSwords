@@ -43,7 +43,7 @@ namespace VoidHeadWOTRNineSwords.DesertWind
               .SetActionType(Kingmaker.UnitLogic.Commands.Base.UnitCommand.CommandType.Standard)
               .SetType(AbilityType.CombatManeuver)
               .AddAbilityRequirementHasItemInHands(type: Kingmaker.UnitLogic.Abilities.Components.AbilityRequirementHasItemInHands.RequirementType.HasMeleeWeapon)
-              .AddAbilityTargetsAround(radius: new Kingmaker.Utility.Feet(30), targetType: Kingmaker.UnitLogic.Abilities.Components.TargetType.Any, condition: ConditionsBuilder.New().IsCaster(true).Build())
+              .AddAbilityTargetsAround(radius: new Kingmaker.Utility.Feet(60), targetType: Kingmaker.UnitLogic.Abilities.Components.TargetType.Any, condition: ConditionsBuilder.New().IsCaster(true).Build())
               .AddAbilitySpawnFx(AbilitySpawnFxAnchor.Caster, prefabLink: AbilityRefs.FlareBurst.Reference.Get().GetComponent<AbilitySpawnFx>().PrefabLink, time: AbilitySpawnFxTime.OnApplyEffect)
               .AddAbilityEffectRunAction
               (
@@ -53,7 +53,7 @@ namespace VoidHeadWOTRNineSwords.DesertWind
                   .ConditionalSaved
                   (
                     failed: ActionsBuilder.New().DealDamage(DamageTypes.Energy(Kingmaker.Enums.Damage.DamageEnergyType.Fire), ContextDice.Value(Kingmaker.RuleSystem.DiceType.One, 100)),
-                    succeed: ActionsBuilder.New().DealDamage(DamageTypes.Energy(Kingmaker.Enums.Damage.DamageEnergyType.Fire), ContextDice.Value(Kingmaker.RuleSystem.DiceType.One, 50), half: true)
+                    succeed: ActionsBuilder.New().DealDamage(DamageTypes.Energy(Kingmaker.Enums.Damage.DamageEnergyType.Fire), ContextDice.Value(Kingmaker.RuleSystem.DiceType.One, 50))
                   )
                 )
               )

@@ -30,6 +30,14 @@ namespace VoidHeadWOTRNineSwords.Components
         (ConditionsBuilder.New().CasterHasFact(MythicManeuverFocus.Guid), new ContextValue{Property = Kingmaker.UnitLogic.Mechanics.Properties.UnitProperty.MythicLevel, ValueType = ContextValueType.CasterProperty})
       };
     }
+    public static int GetManeuverDCModifierNumeric(UnitEntityData caster, string disciplineFocusGuid)
+    {
+      int modifier = 0;
+      if (caster.Facts.FindById(ManeuverFocus.Guid) != null) modifier++;
+      if (caster.Facts.FindById(disciplineFocusGuid) != null) modifier++;
+      if (caster.Facts.FindById(MythicManeuverFocus.Guid) != null) modifier += caster.Progression.MythicLevel;
+      return modifier;
+    }
     public static List<(ConditionsBuilder conditions, ContextValue modifier)> GetManeuverDCModifier(Kingmaker.UnitLogic.Mechanics.Properties.UnitProperty property)
     {
       return new List<(ConditionsBuilder conditions, ContextValue modifier)>

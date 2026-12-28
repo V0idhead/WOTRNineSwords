@@ -68,7 +68,7 @@ namespace VoidHeadWOTRNineSwords.WhiteRaven
         .AddFacts(new() { ability })
         .AddCombatStateTrigger(ActionsBuilder.New().RestoreResource(ManeuverResources.ManeuverResourceGuid))
 #if !DEBUG
-        .AddPrerequisiteFeature(DisciplineProficencies.TigerClawProficencyGuid, hideInUI: true)
+        .AddPrerequisiteFeature(DisciplineProficencies.WhiteRavenProficencyGuid, hideInUI: true)
 #endif
         .Configure();
     }

@@ -1986,7 +1986,7 @@
   },
   {
     "Key": "WrathOfTime.Desc",
-    "enGB": "Discipline: Riven Hourglass\nManeuver Type: Strike\nRequired Initiator Level: Swordsage 15\nRequired Maneuvers: 3 Riven Hourglass\nWhen you initiate this maneuver, you unleash a 120-foot cone of violent temporal energy dealing 12d6 damage to all creatures, a Will save (DC 18 + your Wisdom modifier) reduces this damage by half."
+    "enGB": "Discipline: Riven Hourglass\nManeuver Type: Strike\nRequired Initiator Level: Swordsage 15\nRequired Maneuvers: 3 Riven Hourglass\nWhen you initiate this maneuver, you unleash a 120-foot cone of violent temporal energy dealing 12d6 damage to all creatures, a Fortitude save (DC 18 + your Wisdom modifier) reduces this damage by half."
   },
   {
     "Key": "BreakTheHourglass.Name",

@@ -66,7 +66,7 @@ namespace VoidHeadWOTRNineSwords.WhiteRaven
         .SetRanks(1)
         .AddFacts(new() { activatable })
 #if !DEBUG
-        .AddPrerequisiteFeature(DisciplineProficencies.TigerClawProficencyGuid, hideInUI: true)
+        .AddPrerequisiteFeature(DisciplineProficencies.WhiteRavenProficencyGuid, hideInUI: true)
         .AddPrerequisiteFeature(InitiatorLevels.Lvl8Guid)
         .AddPrerequisiteFeaturesFromList(amount: 1, features: AllManeuversAndStances.WhiteRavenGuids.Except([Guid]).ToList())
 #endif
